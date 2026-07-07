@@ -1,6 +1,6 @@
 # Hello First PR
 
-A tiny practice repo for openning your first pull request on GitHub.
+A tiny practice repo for opening your first pull request on GitHub.
 
 ## What is this?
 
